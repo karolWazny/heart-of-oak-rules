@@ -1,7 +1,7 @@
 Poniższe zasady są opisane zgodnie z przebiegiem tury gry.
 
 # 1. Pogoda
-Na podstawie wskazań barometru z poprzedniej tury należy rzucić na [[Heart of Oak/Tabele/Zmiana pogody|Tabelę zmiany pogody]]. Należy uzupełnić odpowiednie pola w dzienniku pokładowym.
+Na podstawie wskazań barometru z poprzedniej tury należy rzucić na [[Tabele/Zmiana pogody|Tabelę zmiany pogody]]. Należy uzupełnić odpowiednie pola w dzienniku pokładowym.
 
 ## Wpływ na ruch
 Zmiana pogody może mieć wpływ na okręty. Poniższe zasady opisują ten wpływ.
@@ -177,9 +177,9 @@ Jeżeli okręty się zderzyły lub znalazły w odległości 5mm od siebie w dowo
 ## E. Zwroty przez sztag
 Zwrot przez sztag zajmuje dwie tury.
 
-W pierwszej turze zwróć okręt prosto do wiatru. Nie przemieszcza się o drugi odcinek w tej turze. Rzuć na [[Heart of Oak/Tabele/Zwrot przez sztag|Tabelę Zwrotu Przez Sztag]]. Jeżeli okręt wytracił prędkość (taken aback), natychmiast staje w żelazach i dryfuje prosto wstecz o k10mm w każdym odcinku ruchu. W każdej turze, gdy okręt pozostaje w żelazach rzuć na [[Tabele/Utrata masztu|Tabelę utraty masztu 2]].
+W pierwszej turze zwróć okręt prosto do wiatru. Nie przemieszcza się o drugi odcinek w tej turze. Rzuć na [[Tabele/Zwrot przez sztag|Tabelę Zwrotu Przez Sztag]]. Jeżeli okręt wytracił prędkość (taken aback), natychmiast staje w żelazach i dryfuje prosto wstecz o k10mm w każdym odcinku ruchu. W każdej turze, gdy okręt pozostaje w żelazach rzuć na [[Tabele/Utrata masztu|Tabelę utraty masztu 2]].
 
-Jeżeli okręt rozpoczyna fazę Zwrotu Przez Sztag w żelazach, rzuć na [[Heart of Oak/Tabele/Zwrot przez sztag|tabelę zwrotu przez sztag 2]], żeby sprawdzić, czy uda mu się odpaść na któryś hals.
+Jeżeli okręt rozpoczyna fazę Zwrotu Przez Sztag w żelazach, rzuć na [[Tabele/Zwrot przez sztag|tabelę zwrotu przez sztag 2]], żeby sprawdzić, czy uda mu się odpaść na któryś hals.
 
 Jeżeli wszystkie rzuty się udały, w drugiej turze zwrotu przez sztag okręt nie wykonuje pierwszego odcinku ruchu. Zamiast tego spędza ten czas odpadając na odpowiedni hals (obracając się o 1 lub 2 punkty). Potem może wykonać drugi odcinek swojego ruchu normalnie.
 
@@ -324,7 +324,7 @@ Pierwsza salwa każdego okrętu jest zawsze w pełni załadowana.
 Każdy punkt dział musi być obsadzony ludźmi, żeby wystrzelił. Punkt dział wymaga 3 punktów załogi. Punkt karonad wymaga 1 punktu załogi.
 
 ## F. Otwarcie ognia
-Aby wystrzelić, rzuć na [[Heart of Oak/Tabele/Strzelanie|Tabelę Strzelania]].
+Aby wystrzelić, rzuć na [[Tabele/Strzelanie|Tabelę Strzelania]].
 
 Znajdź odpowiedni wynik dla swojego zasięgu. Wyniki są podane w kategoriach “naturalnych” i “modyfikowanych”. Wynik przed zaaplikowaniem modyfikatorów jest wynikiem naturalnym - jest używany do określenia, czy doszło do trafienia krytycznego. Wynik po zastosowaniu modyfikatorów jest wynikiem modyfikowanym i jest używany do określenia, jakie obrażenia zadały kule.
 
@@ -333,7 +333,7 @@ Weź otrzymany wynik i określ, czy doszło do trafienia krytycznego. Następnie
 Pomnóż liczbę punktów dział, które wystrzeliły przez uzyskany wynik, aby uzyskać liczbę trafień. Następnie pomnóż uzyskany wynik przez mnożnik dla amfilady (jeżeli się należy w danej sytuacji). Zaokrąglij końcowy wynik do pełnych jedności zgodnie z zasadami (.5 zaokrąglij w górę). Liczba punktów kadłuba celu zmniejsza się o uzyskany przez Ciebie wynik. Dodatkowo, za każde 3 punkty zadanych kadłubowi obrażeń, cel traci 1 punkt załogi. Na potrzeby utraty załogi punkty obrażeń przenoszą się z tury na turę (jeżeli w tej turze stracisz 1 punkt kadłuba a w kolejnej 2, to tracisz 1 punkt załogi).
 
 ## G. Rozpatrzenie trafień krytycznych
-Jeżeli doszło do trafienia krytycznego, rzuć na odpowiednią [[Heart of Oak/Tabele/Trafienie krytyczne|tabelę trafienia krytycznego]]. Przy strzelaniu na zasięgu średnim sprawdź, czy strzelający celował nisko czy wysoko (jeżeli nie zadeklarował, to strzelał nisko). Na zasięgu dalekim i ekstremalnym nie ma wyboru - trzeba strzelać wysoko. Na zasięgu bliskim i z przyłożenia trzeba strzelać nisko.
+Jeżeli doszło do trafienia krytycznego, rzuć na odpowiednią [[Tabele/Trafienie krytyczne|tabelę trafienia krytycznego]]. Przy strzelaniu na zasięgu średnim sprawdź, czy strzelający celował nisko czy wysoko (jeżeli nie zadeklarował, to strzelał nisko). Na zasięgu dalekim i ekstremalnym nie ma wyboru - trzeba strzelać wysoko. Na zasięgu bliskim i z przyłożenia trzeba strzelać nisko.
 
 Jeżeli gracz strzelał wysoko, sprawdź, czy korzystał z kul łańcuchowych. Jeżeli gracz strzelał wysoko ORAZ korzystał z kul łańcuchowych, dodaje +5 do rzutu na tabelę trafienia krytycznego (jednak wcześniej odejmuje 20 od rzutu na trafienie).
 
