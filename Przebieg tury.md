@@ -11,16 +11,16 @@ Jeżeli wiatr podniesie się powyżej 8, należy traktować go jako 8.
 
 Wiatr może się wzmóc do poziomu, przy którym obecne ustawienie żagli nie jest już bezpieczne.
 
-Jeżeli po zwiększeniu siły wiatru ustawienie żagli jest oznaczone jako (*) (ryzykowne), należy rzucić na [[Heart of Oak/Tabele/Utrata masztu|Tabelę Utraty Masztu I/IB]]. Ten rzut należy wykonać w pierwszej turze, przy której ustawienie żagli jest niebezpieczne i ponawiać w każdej turze, w której okręt jest ostrzelany.
+Jeżeli po zwiększeniu siły wiatru ustawienie żagli jest oznaczone jako (*) (ryzykowne), należy rzucić na [[Tabele/Utrata masztu|Tabelę Utraty Masztu I/IB]]. Ten rzut należy wykonać w pierwszej turze, przy której ustawienie żagli jest niebezpieczne i ponawiać w każdej turze, w której okręt jest ostrzelany.
 
-Jeżeli okręt utracił maszt, należy od razu rzucić na [[Heart of Oak/Tabele/Utrata masztu|Tabelę Utraty Masztu II]], żeby sprawdzić, czy nie pociągnął za sobą kolejnego. W skrajnym przypadku, okręt może od razu stracić wszystkie maszty.
+Jeżeli okręt utracił maszt, należy od razu rzucić na [[Tabele/Utrata masztu|Tabelę Utraty Masztu II]], żeby sprawdzić, czy nie pociągnął za sobą kolejnego. W skrajnym przypadku, okręt może od razu stracić wszystkie maszty.
 
-Jeżeli wiatr wzmógł się do poziomu, dla którego obecne ustawienie żagli jest zabronione (brak wartości w tabeli), okręt automatycznie traci 1 maszt. Należy rzucić na [[Heart of Oak/Tabele/Utrata masztu|Tabelę Utraty Masztu II]], żeby sprawdzić, czy pociągnął za sobą kolejne. Jeżeli przetrwały, zakładamy, że ich ustawienie żagli zmalało do maksymalnego bezpiecznego poziomu.
+Jeżeli wiatr wzmógł się do poziomu, dla którego obecne ustawienie żagli jest zabronione (brak wartości w tabeli), okręt automatycznie traci 1 maszt. Należy rzucić na [[Tabele/Utrata masztu|Tabelę Utraty Masztu II]], żeby sprawdzić, czy pociągnął za sobą kolejne. Jeżeli przetrwały, zakładamy, że ich ustawienie żagli zmalało do maksymalnego bezpiecznego poziomu.
 
 ### Wiatr słabnie
 Gdy wiatr spadnie do 1, nie ma wiatru. Jednostki mogą się poruszać przez hol, na wiosłach lub przez kedging (patrz odpowiednie sekcje zasad).
 
-Przy wietrze 2, część jednostek złapie podmuch, ale nie wszystkie. Każda jednostka ma 20% szans na złapanie podmuchu. Jeżeli się udało, rzuć na [[Heart of Oak/Tabele/Podmuchy|tabelę]].
+Przy wietrze 2, część jednostek złapie podmuch, ale nie wszystkie. Każda jednostka ma 20% szans na złapanie podmuchu. Jeżeli się udało, rzuć na [[Tabele/Podmuchy|tabelę]].
 
 |Wynik|Rezultat|
 |-|-|
@@ -31,7 +31,7 @@ Przy wietrze 2, część jednostek złapie podmuch, ale nie wszystkie. Każda je
 Podmuch przychodzi z normalnego kierunku i ma siłę 3. Kolejny rzut na podmuchu nastęouje dopiero po ustaniu aktualnego podmuchu.
 
 ### Kąt martwy
-Jeżeli na skutek zmiany kierunku wiatru okręt znajdzie się w kącie martwym, należy rzucić na [[Heart of Oak/Tabele/Utrata masztu|Tabelę Utraty Masztu II]]. Jeżeli nie doszło do Utraty Masztu, należy obrócić okręt do położenia względem wiatru sprzed zmiany kierunku wiatru (tzn. jeżeli był w bajdewindzie prawego halsu, nadal jest w bajdewindzie prawego halsu). Ten obrót nie liczy się do przysługującego w turze limitu obrotu.
+Jeżeli na skutek zmiany kierunku wiatru okręt znajdzie się w kącie martwym, należy rzucić na [[Tabele/Utrata masztu|Tabelę Utraty Masztu II]]. Jeżeli nie doszło do Utraty Masztu, należy obrócić okręt do położenia względem wiatru sprzed zmiany kierunku wiatru (tzn. jeżeli był w bajdewindzie prawego halsu, nadal jest w bajdewindzie prawego halsu). Ten obrót nie liczy się do przysługującego w turze limitu obrotu.
 
 Jeżeli maszt się przewrócił, okręt stoi 'w żelazach'.
 
@@ -53,7 +53,7 @@ Liniowce mogą przypisać do dwóch punktów załogi do napraw; wszystkie inne o
 |4|2|
 |5|3|
 
-Jeżeli do żagli będzie przypisane zbyt mało załogi, okręt porusza się normalnie, ale w każdej kolejnej turze, w której ta sytuacja trwa (every turn the situation continues), gracz musi rzucić na [[Heart of Oak/Tabele/Utrata masztu|Tabelę Utraty Masztu II]] za każdy maszt z niewystarczającą załogą.
+Jeżeli do żagli będzie przypisane zbyt mało załogi, okręt porusza się normalnie, ale w każdej kolejnej turze, w której ta sytuacja trwa (every turn the situation continues), gracz musi rzucić na [[Tabele/Utrata masztu|Tabelę Utraty Masztu II]] za każdy maszt z niewystarczającą załogą.
 
 - ### Do kabestanu
 Jeżeli okręt podnosi kotwicę bądź przemieszcza się przez kedging, załoga musi być przypisana do kabestanu.
@@ -161,7 +161,7 @@ Jeżeli nie doszło do kolizji, przemieść okręt normalnie (nawet, jeżeli prz
 
 Jeżeli doszło do kolizji, oznacza to koniec ruchu dla obu okrętów w tej turze. Dodatkowo, rzuć k100. Na 1-50, okręty się splątały - żaden nie może wykonać ruchu, jeżeli wcześniej się nie odetnie (lub nie zostanie odcięty - patrz sekcja 4.A o rozkazach).
 
-Przy kolizji rzuć też na [[Heart of Oak/Tabele/Utrata masztu|Tabelę Utraty Masztu 2]], ale tylko dla okrętu, który wykonywał swój ruch w momencie zderzenia (w ten sposób zasady karzą graczy, którzy nieumiejętnie manewrują). Jeżeli maszt się przewróci, rzuć jeszcze raz (standardowo, maszt może pociągnąć kolejne). Każdy maszt ma 50% szans na przewrócenie się w kierunku, w którym wieje wiatr. W przeciwnym przypadku maszt przewraca się prosto w przód. Maszt przewrócony na burtę uniemożliwia skręcanie w przeciwną stronę i zmusza do wykonywania obrotu o przynajmniej jeden punkt na turę w kierunku burty, na którą maszt upadł. Sytuacja ta trwa do odcięcia przewróconego masztu.
+Przy kolizji rzuć też na [[Tabele/Utrata masztu|Tabelę Utraty Masztu 2]], ale tylko dla okrętu, który wykonywał swój ruch w momencie zderzenia (w ten sposób zasady karzą graczy, którzy nieumiejętnie manewrują). Jeżeli maszt się przewróci, rzuć jeszcze raz (standardowo, maszt może pociągnąć kolejne). Każdy maszt ma 50% szans na przewrócenie się w kierunku, w którym wieje wiatr. W przeciwnym przypadku maszt przewraca się prosto w przód. Maszt przewrócony na burtę uniemożliwia skręcanie w przeciwną stronę i zmusza do wykonywania obrotu o przynajmniej jeden punkt na turę w kierunku burty, na którą maszt upadł. Sytuacja ta trwa do odcięcia przewróconego masztu.
 
 Jeżeli okręt traci maszt, załoganci przypisani do tego masztu są uznani za poległych.
 
@@ -177,7 +177,7 @@ Jeżeli okręty się zderzyły lub znalazły w odległości 5mm od siebie w dowo
 ## E. Zwroty przez sztag
 Zwrot przez sztag zajmuje dwie tury.
 
-W pierwszej turze zwróć okręt prosto do wiatru. Nie przemieszcza się o drugi odcinek w tej turze. Rzuć na [[Heart of Oak/Tabele/Zwrot przez sztag|Tabelę Zwrotu Przez Sztag]]. Jeżeli okręt wytracił prędkość (taken aback), natychmiast staje w żelazach i dryfuje prosto wstecz o k10mm w każdym odcinku ruchu. W każdej turze, gdy okręt pozostaje w żelazach rzuć na [[Heart of Oak/Tabele/Utrata masztu|Tabelę utraty masztu 2]].
+W pierwszej turze zwróć okręt prosto do wiatru. Nie przemieszcza się o drugi odcinek w tej turze. Rzuć na [[Heart of Oak/Tabele/Zwrot przez sztag|Tabelę Zwrotu Przez Sztag]]. Jeżeli okręt wytracił prędkość (taken aback), natychmiast staje w żelazach i dryfuje prosto wstecz o k10mm w każdym odcinku ruchu. W każdej turze, gdy okręt pozostaje w żelazach rzuć na [[Tabele/Utrata masztu|Tabelę utraty masztu 2]].
 
 Jeżeli okręt rozpoczyna fazę Zwrotu Przez Sztag w żelazach, rzuć na [[Heart of Oak/Tabele/Zwrot przez sztag|tabelę zwrotu przez sztag 2]], żeby sprawdzić, czy uda mu się odpaść na któryś hals.
 
@@ -196,7 +196,7 @@ Okręt w bajdewindzie może stanąć w dryf. Obróć go burtą do wiatru. Nie pr
 Okręt może zmienić ustawienie żagli o 1 (zgodnie z rozkazami dowódcy).
 Nie może jednak nigdy zmienić ustawienia na niedozwolone w aktualnych warunkach pogodowych.
 
-Jeżeli okręt zmieni żagle na ryzykowne (oznaczone gwiazdką w tabeli), rzuć na [[Heart of Oak/Tabele/Utrata masztu|Tabelę Utraty Masztu 1]]. Jeżli maszt się przewrócił, oczywiście rzuć na tabelę 2, czy inne maszty nie zostały pociągnięte za pierwszym.
+Jeżeli okręt zmieni żagle na ryzykowne (oznaczone gwiazdką w tabeli), rzuć na [[Tabele/Utrata masztu|Tabelę Utraty Masztu 1]]. Jeżli maszt się przewrócił, oczywiście rzuć na tabelę 2, czy inne maszty nie zostały pociągnięte za pierwszym.
 
 Jeżeli na skutek stawiania żagli przewrócił się maszt, nowe ustawienie żagli nie wchodzi w życie.
 
@@ -355,7 +355,7 @@ Działa muszą być obsadzone by strzelać, jednak przeładowują się same.
 ## I. Poddanie się i zatopienie okrętu
 Jeżeli obrażenia kadłuba przekroczą 50% początkowej wytrzymałości okrętu, okręt może się poddać lub zatonąć.
 
-Rzuć k10 na [[Heart of Oak/Tabele/Poddanie się i zatopienie|tabelę]] dla odpowiedniego progu obrażeń. Rzuć za każdy przekraczany próg - tzn. jeżeli okręt doznał dużych obrażeń od 40% do 85% kadłuba, rzuca kolejno na tabelę dla 50%, 60%, 70% i 80%.
+Rzuć k10 na [[Tabele/Poddanie się i zatopienie|tabelę]] dla odpowiedniego progu obrażeń. Rzuć za każdy przekraczany próg - tzn. jeżeli okręt doznał dużych obrażeń od 40% do 85% kadłuba, rzuca kolejno na tabelę dla 50%, 60%, 70% i 80%.
 
 Jeżeli okręt rzucił już na tabelę danego progu, nie będzie musiał rzucać na nią ponownie. Tzn. jeżeli dokona napraw z 62% obrażeń kadłuba na 58%, po czym znów otrzyma obrażenia do 64%, nie musi rzucać na tabelę dla 60% (ponieważ już to zrobił).
 
