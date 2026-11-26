@@ -22,4 +22,4 @@ Jeżeli okręt wytracił prędkość (taken aback) i stoi “w żelazach”, rzu
 |34-67|Okręt dryfuje wstecz, pozostając w żelazach|
 |68-00|Okręt odpada w lewo|
 
-W każdej turze, w której okręt pozostaje w żelazach, rzuć na [[Heart of Oak/Tabele/Utrata masztu|Tabelę utraty masztu 2]].
+W każdej turze, w której okręt pozostaje w żelazach, rzuć na [[Tabele/Utrata masztu|Tabelę utraty masztu 2]].
